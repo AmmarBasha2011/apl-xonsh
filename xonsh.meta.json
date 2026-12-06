@@ -1,0 +1,48 @@
+{
+ "lib": "xonsh",
+ "top": "xompletions",
+ "roots": [
+  "xompletions"
+ ],
+ "title": "مكتبة xonsh — مكتبة xompletions للغة APL للغة APL",
+ "funcs": 4,
+ "consts": 0,
+ "mods": [
+  "xompletions",
+  "xompletions.cd",
+  "xompletions.gh",
+  "xompletions.pip",
+  "xompletions.rmdir"
+ ],
+ "dropped_syntax": [],
+ "dropped_unresolved": [],
+ "names_preserved": 4,
+ "names_added": 0,
+ "names_published_name_taken": [],
+ "func_items": {
+  "كسومبليتيونس_بيب_كسونش_كومبليت": "xompletions.pip.xonsh_complete",
+  "كسومبليتيونس_رمدير_كسونش_كومبليت": "xompletions.rmdir.xonsh_complete",
+  "كسومبليتيونس_غ_كسونش_كومبليت": "xompletions.gh.xonsh_complete",
+  "كسومبليتيونس_كد_كسونش_كومبليت": "xompletions.cd.xonsh_complete"
+ },
+ "const_items": {},
+ "environment": {
+  "python": "3.10.12",
+  "packages": {
+   "xompletions": {
+    "distributions": {
+     "xonsh": "0.19.9"
+    },
+    "paths": 4
+   }
+  }
+ },
+ "path_delta_by_root": {
+  "xompletions": {
+   "added": 0,
+   "removed": 3
+  }
+ },
+ "words_before": 7,
+ "words_after": 4
+}
