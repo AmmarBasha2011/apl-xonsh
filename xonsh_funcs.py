@@ -1,6 +1,6 @@
 """مولّد تلقائياً — مكتبة xonsh لـ APL.
 
-مكتبة xompletions للغة APL.
+مكتبة xonsh — مكتبة xompletions للغة APL للغة APL.
 
 كل الأسماء وُلّدت آلياً من معرّفات الحزمة الحقيقية xompletions، وتُرجم كل اسم إلى مسار
 Python كامل. كل عنصر يشير إلى كائن Python حقيقي في الحزمة.
@@ -10,10 +10,7 @@ import re
 
 XONSH_FUNCS = {
     "كسومبليتيونس_بيب_كسونش_كومبليت": "xompletions.pip.xonsh_complete",
-    "كسومبليتيونس_بيثون_كسونش_كومبليت": "xompletions.python.xonsh_complete",
-    "كسومبليتيونس_جيت_كسونش_كومبليت": "xompletions.git.xonsh_complete",
     "كسومبليتيونس_رمدير_كسونش_كومبليت": "xompletions.rmdir.xonsh_complete",
-    "كسومبليتيونس_سودو_كسونش_كومبليت": "xompletions.sudo.xonsh_complete",
     "كسومبليتيونس_غ_كسونش_كومبليت": "xompletions.gh.xonsh_complete",
     "كسومبليتيونس_كد_كسونش_كومبليت": "xompletions.cd.xonsh_complete",
 }
@@ -21,12 +18,12 @@ XONSH_FUNCS = {
 XONSH_CONSTS = {
 }
 
-IMPORT_MODULES = ['xompletions', 'xompletions.cd', 'xompletions.gh', 'xompletions.git', 'xompletions.pip', 'xompletions.python', 'xompletions.rmdir', 'xompletions.sudo']
+IMPORT_MODULES = ['xompletions', 'xompletions.cd', 'xompletions.gh', 'xompletions.pip', 'xompletions.rmdir']
 IMPORT_CHECK = r"(?<![\w.])(?:xompletions)\."
 IMPORT_STATEMENT = "import " + ", ".join(IMPORT_MODULES)
 
 XONSH_HELP = [
-    "# xonsh - مكتبة xompletions للغة APL",
+    "# xonsh - مكتبة xonsh — مكتبة xompletions للغة APL للغة APL",
 ]
 
 _XONSH_TOKEN = re.compile(
