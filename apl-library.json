@@ -1,20 +1,20 @@
 {
-  "name": "xonsh",
-  "package": "xonsh",
-  "version": "1.0.0",
-  "title": "مكتبة xonsh — مكتبة xompletions للغة APL للغة APL",
-  "description": "مكتبة xompletions للغة APL. كلمات عربية للغة APL تلف حزمة xompletions.",
-  "entry": "xonsh_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "xonsh"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "xonsh"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-xonsh"
+ "name": "xonsh",
+ "package": "xonsh",
+ "version": "1.0.0",
+ "title": "مكتبة xonsh للغة APL",
+ "description": "مكتبة xompletions للغة APL. كلمات عربية للغة APL تلف حزمة xompletions.",
+ "entry": "xonsh_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "xonsh"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "xonsh"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-xonsh"
 }
